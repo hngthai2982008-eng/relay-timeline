@@ -1,0 +1,451 @@
+.workspace {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  --line: 1px solid var(--r-hairline);
+  overflow-wrap: anywhere;
+}
+.workspace .wordmark,
+.workspace .project {
+  color: var(--r-ink);
+}
+.theme {
+  flex-shrink: 0;
+  min-height: 38px;
+  padding: 0 9px;
+  border: 1px solid var(--r-hairline-strong);
+  border-radius: 6px;
+  background: var(--r-surface);
+  color: var(--r-ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+.wrap {
+  width: min(1160px, 92%);
+  margin-inline: auto;
+}
+.workspace main {
+  flex: 1;
+  padding-block: clamp(30px, 6vw, 80px);
+}
+.workspace footer {
+  border-top: var(--line);
+  padding: 18px 0;
+  color: var(--r-ink-muted);
+  font-size: 14px;
+}
+.workspace .line {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.workHeader {
+  border-bottom: var(--line);
+}
+.workHeader .line {
+  min-height: 70px;
+  padding-block: 10px;
+}
+.workspace .wordmark {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font: 750 23px var(--font-relay-display);
+  letter-spacing: -0.04em;
+  margin-right: auto;
+}
+.workspace .identity {
+  font-size: 14px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.identity b {
+  color: var(--r-cobalt);
+  background: var(--r-cobalt-soft);
+  padding: 3px 8px;
+  border-radius: 4px;
+  text-transform: capitalize;
+}
+.workspace h1,
+.workspace h2 {
+  font-family: var(--font-relay-display);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+.workspace h1 {
+  font-size: clamp(36px, 5vw, 66px);
+  margin: 12px 0 18px;
+}
+.workspace h2 {
+  font-size: 24px;
+}
+.workspace .kicker,
+.entryLink {
+  color: var(--r-cobalt);
+  font-weight: 650;
+}
+.entryLink {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.workspace .muted,
+.taskName span,
+.taskName small {
+  color: var(--r-ink-muted);
+}
+.workspace .sheet,
+.schedule {
+  padding: clamp(18px, 3vw, 36px);
+  border: var(--line);
+  border-radius: 10px;
+  background: var(--r-surface);
+}
+.workspace .sign {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  max-width: 990px;
+  margin: 3vw auto;
+  align-items: start;
+}
+.workspace .sign h1 {
+  font-size: clamp(36px, 4.2vw, 56px);
+}
+.workspace .sign .sheet p {
+  padding: 14px 0 24px;
+}
+.workspace code {
+  background: var(--r-yellow-soft);
+  padding: 2px 5px;
+}
+.workspace .stack {
+  display: grid;
+  gap: 18px;
+  margin-top: 32px;
+}
+.workspace .demoAccount {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+  padding: 16px 10px;
+  border-top: var(--line);
+  gap: 4px;
+  font-size: 15px;
+}
+.workspace .demoAccount:is(:hover, [aria-pressed="true"]) {
+  background: var(--r-cobalt-soft);
+  color: var(--r-cobalt);
+}
+.workspace label {
+  display: grid;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 650;
+  min-width: 0;
+}
+.workspace input,
+.workspace label select {
+  min-width: 0;
+  width: 100%;
+  border: 1px solid var(--r-hairline-strong);
+  border-radius: 5px;
+  background: var(--r-surface);
+  padding: 10px 12px;
+  min-height: 48px;
+  font-size: 16px;
+  font-weight: 450;
+}
+.workspace .action,
+.workspace .flat {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 650;
+}
+.workspace .action {
+  background: #1647d6;
+  color: white;
+}
+.workspace .action:hover {
+  background: #0f38b3;
+}
+.workspace .flat {
+  border: 1px solid var(--r-hairline-strong);
+}
+.workspace .flat:hover {
+  background: var(--r-surface-muted);
+}
+.workspace [role="alert"],
+.workspace .danger {
+  color: var(--r-coral-ink);
+  font-weight: 600;
+}
+.workspace button:disabled:not(.bar) {
+  opacity: 0.62;
+  cursor: default;
+}
+.workspace .addProject {
+  align-items: end;
+  margin: 36px 0;
+}
+.workspace .addProject label {
+  flex: 1 1 250px;
+  max-width: 460px;
+}
+.projectList {
+  border-bottom: var(--line);
+  margin-top: 32px;
+}
+.workspace .project {
+  padding: 24px 8px;
+  border-top: var(--line);
+  flex-wrap: nowrap;
+}
+.project:hover {
+  background: var(--r-surface);
+}
+.project strong {
+  font-size: clamp(18px, 2vw, 26px);
+  letter-spacing: -0.03em;
+  margin-right: auto;
+}
+.project span {
+  flex-shrink: 0;
+}
+.project span:last-child {
+  font-size: 22px;
+}
+.project .square {
+  width: 14px;
+  height: 14px;
+  background: var(--r-cobalt);
+  border-radius: 2px;
+}
+.project:nth-child(3n + 2) .square {
+  background: var(--r-yellow);
+}
+.project:nth-child(3n) .square {
+  background: var(--r-coral);
+}
+.workspace .titleRow {
+  margin: 16px 0;
+  justify-content: space-between;
+}
+.titleRow h1 {
+  max-width: 100%;
+}
+.workspace .feedback {
+  min-height: 44px;
+  padding: 10px 0;
+  color: var(--r-teal);
+  font-weight: 600;
+}
+.workspace .feedback:has(+ [role="alert"]) {
+  min-height: 0;
+  padding: 0;
+}
+.workspace .feedback + [role="alert"] {
+  margin-block: 16px;
+}
+.workspace .editor {
+  margin-top: 16px;
+}
+.editor fieldset {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1fr 1.5fr;
+  gap: 14px;
+  margin-block: 18px;
+  min-width: 0;
+}
+.conflict {
+  margin-bottom: 20px;
+  padding: 16px;
+  background: var(--r-yellow-soft);
+  border-left: 4px solid var(--r-yellow);
+}
+.conflict h3 {
+  font-weight: 700;
+}
+.conflict button {
+  margin: 10px 10px 0 0;
+}
+.schedule {
+  padding: 0;
+  overflow: hidden;
+}
+.schedule .range {
+  padding: 20px;
+  justify-content: space-between;
+}
+.trackRow {
+  display: grid;
+  grid-template-columns: clamp(185px, 22vw, 265px) minmax(0, 1fr);
+  border-top: var(--line);
+}
+.taskName {
+  display: grid;
+  gap: 2px;
+  padding: 20px;
+  align-content: center;
+}
+.taskName button,
+.taskName strong {
+  text-align: left;
+  font-size: 16px;
+  font-weight: 670;
+  letter-spacing: -0.015em;
+}
+.taskName button:hover {
+  color: var(--r-cobalt);
+  text-decoration: underline;
+}
+.taskName span,
+.taskName small {
+  font-size: 14px;
+}
+.track {
+  position: relative;
+  min-height: 66px;
+  background: linear-gradient(90deg, var(--r-hairline) 1px, transparent 1px)
+    left top / calc(100% / 7) 100%;
+}
+.ruler {
+  background: var(--r-surface-subtle);
+  color: var(--r-ink-secondary);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.ruler strong {
+  padding: 12px 20px;
+}
+.ruler .track {
+  min-height: 44px;
+}
+.ruler span {
+  position: absolute;
+  top: 12px;
+  padding-left: 7px;
+  white-space: nowrap;
+}
+.schedule .bar {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 40px;
+  --bar-min: 32px;
+  min-width: var(--bar-min);
+  max-width: 100%;
+  border-radius: 5px;
+  background: #1647d6;
+  color: white;
+  display: flex;
+  align-items: center;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  font-size: 14px;
+  font-weight: 640;
+  overflow: hidden;
+}
+.schedule .bar:active {
+  cursor: grabbing;
+}
+.schedule .bar:disabled {
+  cursor: default;
+}
+.schedule .bar[data-tone="1"] {
+  background: #f2b818;
+  color: #19191a;
+}
+.schedule .bar[data-tone="2"] {
+  background: #b7321e;
+}
+.bar span {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  pointer-events: none;
+  text-align: left;
+  padding-left: 8px;
+  flex: 1;
+  min-width: 0;
+}
+.bar i {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: min(35%, 16px);
+  cursor: ew-resize;
+  height: 100%;
+}
+.bar i::after {
+  content: "";
+  width: 5px;
+  height: 16px;
+  border-inline: 1px solid currentColor;
+}
+@media (max-width: 920px) {
+  .editor fieldset {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .workspace .sign {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    max-width: 500px;
+  }
+}
+@media (max-width: 710px) {
+  .workHeader .identity {
+    order: 4;
+    width: 100%;
+  }
+  .workHeader .line {
+    gap: 9px;
+  }
+  .workHeader .flat {
+    padding: 5px 10px;
+    min-height: 38px;
+  }
+  .workspace .titleRow {
+    gap: 0;
+  }
+  .taskName {
+    padding: 14px 0 0;
+  }
+  .trackRow {
+    grid-template-columns: 1fr;
+    padding: 0 14px;
+  }
+  .ruler strong,
+  .ruler span:nth-child(even) {
+    display: none;
+  }
+  .ruler span {
+    padding: 0;
+  }
+  .workspace .range {
+    font-size: 14px;
+    gap: 6px;
+    padding: 14px;
+  }
+  .workspace .range h2 {
+    font-size: 20px;
+  }
+  .workspace .editor fieldset {
+    grid-template-columns: 1fr;
+  }
+  .editor .line {
+    gap: 8px;
+  }
+  .workspace .project {
+    gap: 10px;
+  }
+}

@@ -1,0 +1,19 @@
+@import "tailwindcss" source(none);
+@source "./";
+
+body {
+  margin: 0;
+  color: #19191a;
+  background: #fafaf8;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button:enabled, summary { cursor: pointer; }
+:focus-visible { outline: 3px solid #2156ee; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
