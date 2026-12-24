@@ -1,4 +1,4 @@
-# ![Relay](public/relay/relay-icon.svg) Relay
+# <img src="public/relay/relay-icon.svg" alt="" width="36" height="36" align="center"> Relay
 
 [![Relay checks](https://github.com/hngthai2982008-eng/relay-timeline/actions/workflows/check.yml/badge.svg)](https://github.com/hngthai2982008-eng/relay-timeline/actions/workflows/check.yml)
 
